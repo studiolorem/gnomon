@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0b0d17;
+  --color-ink-2: #131626;
+  --color-ink-3: #1d2135;
+  --color-line: #2a2f48;
+  --color-parchment: #efe7d6;
+  --color-mist: #a29fb6;
+  --color-brass: #c9a35c;
+  --color-brass-light: #dcbb7a;
+  --color-ember: #e48a72;
+  --font-sans: var(--font-geist-sans);
+  --font-display: var(--font-cormorant);
+}
+
+body {
+  background:
+    radial-gradient(1200px 600px at 50% -10%, #1b2040 0%, transparent 60%),
+    var(--color-ink);
+  color: var(--color-parchment);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+input[type="date"],
+input[type="time"] {
+  color-scheme: dark;
+}
+
+@keyframes sundial {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sundial-spin {
+  animation: sundial 1.4s linear infinite;
+}

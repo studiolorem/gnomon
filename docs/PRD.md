@@ -45,7 +45,7 @@ The general public, in practice a small audience arriving from a portfolio site 
 - **Unknown birth time:** calculate with a noon default, hide houses and Rising sign, and tell the oracle that houses are unknown.
 
 ### 5.2 Chart calculation
-- Library: **kerykeion** (Python), built on the **Swiss Ephemeris**.
+- Library: **kerykeion** 6 (Python), using its built-in **libephemeris** engine (the successor to its Swiss Ephemeris backend).
 - Natal chart: planets (Sun–Pluto, plus North Node and Chiron), signs, houses (Placidus by default), major aspects, chart wheel SVG.
 - **Transits:** today's planet positions and their aspects to the natal chart, recalculated on each question.
 - Charts are calculated on demand and never stored on the server.
@@ -135,7 +135,7 @@ Claude API (server-side key)
 
 ## 9. Licensing
 
-- kerykeion and the Swiss Ephemeris are licensed under the **AGPL**. Serving the app publicly means its source code must be made available, which a public GitHub repository satisfies. A commercial Swiss Ephemeris license would be needed for a closed-source or paid version.
+- kerykeion and libephemeris are licensed under the **AGPL-3.0**. Serving the app publicly means its source code must be made available, which a public GitHub repository satisfies. A closed-source or paid version would need different licensing.
 - Chart interpretations are written by Claude, not copied from any astrology site.
 
 ## 10. Future ideas
