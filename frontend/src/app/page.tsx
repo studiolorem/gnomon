@@ -16,6 +16,16 @@ export default function Home() {
         <p className="mt-3 text-mist">The sky casts a shadow on your life. Ask what it’s pointing to.</p>
       </header>
       <Gnomon />
+      <footer className="mt-20 border-t border-line/60 pt-6 text-center text-xs text-mist/70">
+        Gnomon is open source under the{" "}
+        <a href="https://github.com/studiolorem/gnomon/blob/main/LICENSE" className="text-brass hover:underline">
+          AGPL-3.0
+        </a>
+        .{" "}
+        <a href="https://github.com/studiolorem/gnomon" className="text-brass hover:underline">
+          Source code
+        </a>
+      </footer>
     </main>
   );
 }

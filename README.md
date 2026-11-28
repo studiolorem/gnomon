@@ -61,4 +61,4 @@ Open http://localhost:3000.
 
 ## License
 
-AGPL-3.0, because the chart engine (kerykeion and libephemeris) is AGPL-licensed.
+[AGPL-3.0](LICENSE), because the chart engine (kerykeion and libephemeris) is AGPL-licensed.
